@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang='en'>
+<head>
+  <meta charset='utf-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <title>SIM Case 001 - SIM Forensic Report</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f4f1ea;
+      --panel: #ffffff;
+      --ink: #17202a;
+      --muted: #5a6572;
+      --accent: #0f766e;
+      --accent-soft: #d9f2ef;
+      --line: #d9ddd7;
+      --shadow: 0 18px 40px rgba(23, 32, 42, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, Segoe UI, Arial, sans-serif;
+      background: radial-gradient(circle at top left, #fff7e8, transparent 30%), linear-gradient(180deg, #f7f5ef, #eef2f4 70%);
+      color: var(--ink);
+    }
+    header { padding: 48px 24px 20px; max-width: 1280px; margin: 0 auto; }
+    h1 { margin: 0 0 10px; font-size: clamp(2rem, 4vw, 3.5rem); }
+    .subtitle { color: var(--muted); max-width: 70ch; line-height: 1.5; }
+    main { max-width: 1280px; margin: 0 auto; padding: 0 24px 48px; }
+    .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); margin: 24px 0; }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 18px; box-shadow: var(--shadow); }
+    .card strong { display: block; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+    .card span { display: block; font-size: 2rem; font-weight: 700; margin-top: 6px; color: var(--accent); }
+    section { background: rgba(255, 255, 255, 0.82); backdrop-filter: blur(8px); border: 1px solid var(--line); border-radius: 24px; padding: 20px; box-shadow: var(--shadow); margin-bottom: 22px; }
+    h2 { margin-top: 0; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+    .muted { color: var(--muted); }
+    .two-col { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 16px; }
+    @media (max-width: 900px) { .two-col { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SIM Case 001</h1>
+    <p class='subtitle'>SIM forensic extraction and analysis report for F:\GitHub\SIM_Forensic\sample_evidence.</p>
+  </header>
+  <main>
+    <div class='grid'>
+      <div class='card'><strong>Evidence files</strong><span>3</span></div>
+      <div class='card'><strong>Artifacts</strong><span>3</span></div>
+      <div class='card'><strong>Total bytes</strong><span>271</span></div>
+      <div class='card'><strong>Formats</strong><span>3</span></div>
+    </div>
+
+    <section>
+      <h2>Artifact Breakdown</h2>
+      <div class='grid'>
+        <div class='card'><strong>contact</strong><span>1</span></div><div class='card'><strong>sms</strong><span>2</span></div>
+      </div>
+    </section>
+
+    <section class='two-col'>
+      <div>
+        <h2>Artifacts</h2>
+        <table>
+          <thead>
+            <tr><th>Type</th><th>Title</th><th>Timestamp</th><th>Format</th><th>Source</th><th>Content</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>sms</td><td>Team Meeting</td><td></td><td>xml</td><td>F:\GitHub\SIM_Forensic\sample_evidence\calendar.xml</td><td>Team Meeting</td></tr>
+<tr><td>sms</td><td>2025-06-15T14:00:00</td><td></td><td>xml</td><td>F:\GitHub\SIM_Forensic\sample_evidence\calendar.xml</td><td>2025-06-15T14:00:00</td></tr>
+<tr><td>contact</td><td>John Doe</td><td></td><td>json</td><td>F:\GitHub\SIM_Forensic\sample_evidence\contacts.json</td><td>John Doe | +1-555-0123 | john@example.com</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <h2>Evidence Inventory</h2>
+        <table>
+          <thead>
+            <tr><th>Path</th><th>Size</th><th>Format</th><th>SHA-256</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>F:\GitHub\SIM_Forensic\sample_evidence\calendar.xml</td><td>116</td><td>xml</td><td>ec0423ef28b8c1945d996ad098143a1bd9f0b5f991eb10dbe83324f8cb208b28</td></tr>
+<tr><td>F:\GitHub\SIM_Forensic\sample_evidence\contacts.json</td><td>96</td><td>json</td><td>4585ee9c7f6ed06f9f4f940df84c6672bf9f77542e9b9da4001af487f8805052</td></tr>
+<tr><td>F:\GitHub\SIM_Forensic\sample_evidence\messages.txt</td><td>59</td><td>text</td><td>404027ee722c983a8f12c188108fba9b5c0e09e2093d821d8b13ce0b70ac423f</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

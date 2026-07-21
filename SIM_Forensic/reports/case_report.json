@@ -1,0 +1,90 @@
+{
+  "case_name": "SIM Case 001",
+  "source_root": "F:\\GitHub\\SIM_Forensic\\sample_evidence",
+  "inventory": [
+    {
+      "path": "F:\\GitHub\\SIM_Forensic\\sample_evidence\\calendar.xml",
+      "size_bytes": 116,
+      "sha256": "ec0423ef28b8c1945d996ad098143a1bd9f0b5f991eb10dbe83324f8cb208b28",
+      "detected_format": "xml"
+    },
+    {
+      "path": "F:\\GitHub\\SIM_Forensic\\sample_evidence\\contacts.json",
+      "size_bytes": 96,
+      "sha256": "4585ee9c7f6ed06f9f4f940df84c6672bf9f77542e9b9da4001af487f8805052",
+      "detected_format": "json"
+    },
+    {
+      "path": "F:\\GitHub\\SIM_Forensic\\sample_evidence\\messages.txt",
+      "size_bytes": 59,
+      "sha256": "404027ee722c983a8f12c188108fba9b5c0e09e2093d821d8b13ce0b70ac423f",
+      "detected_format": "text"
+    }
+  ],
+  "artifacts": [
+    {
+      "artifact_type": "sms",
+      "source_path": "F:\\GitHub\\SIM_Forensic\\sample_evidence\\calendar.xml",
+      "source_format": "xml",
+      "title": "Team Meeting",
+      "timestamp": "",
+      "content": "Team Meeting",
+      "attributes": {
+        "tag": "title",
+        "text": "Team Meeting"
+      }
+    },
+    {
+      "artifact_type": "sms",
+      "source_path": "F:\\GitHub\\SIM_Forensic\\sample_evidence\\calendar.xml",
+      "source_format": "xml",
+      "title": "2025-06-15T14:00:00",
+      "timestamp": "",
+      "content": "2025-06-15T14:00:00",
+      "attributes": {
+        "tag": "start",
+        "text": "2025-06-15T14:00:00"
+      }
+    },
+    {
+      "artifact_type": "contact",
+      "source_path": "F:\\GitHub\\SIM_Forensic\\sample_evidence\\contacts.json",
+      "source_format": "json",
+      "title": "John Doe",
+      "timestamp": null,
+      "content": "John Doe | +1-555-0123 | john@example.com",
+      "attributes": {
+        "email": "john@example.com",
+        "name": "John Doe",
+        "phone": "+1-555-0123"
+      }
+    }
+  ],
+  "summary": {
+    "case_name": "SIM Case 001",
+    "source_root": "F:\\GitHub\\SIM_Forensic\\sample_evidence",
+    "file_count": 3,
+    "artifact_count": 3,
+    "total_bytes": 271,
+    "artifact_types": {
+      "sms": 2,
+      "contact": 1
+    },
+    "format_counts": {
+      "xml": 1,
+      "json": 1,
+      "text": 1
+    },
+    "timeline": [],
+    "top_sources": [
+      {
+        "source": "calendar.xml",
+        "count": 2
+      },
+      {
+        "source": "contacts.json",
+        "count": 1
+      }
+    ]
+  }
+}

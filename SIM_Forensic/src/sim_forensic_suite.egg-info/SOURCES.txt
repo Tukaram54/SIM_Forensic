@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/sim_forensic/__init__.py
+src/sim_forensic/__main__.py
+src/sim_forensic/analyzer.py
+src/sim_forensic/cli.py
+src/sim_forensic/extractors.py
+src/sim_forensic/models.py
+src/sim_forensic/report.py
+src/sim_forensic_suite.egg-info/PKG-INFO
+src/sim_forensic_suite.egg-info/SOURCES.txt
+src/sim_forensic_suite.egg-info/dependency_links.txt
+src/sim_forensic_suite.egg-info/entry_points.txt
+src/sim_forensic_suite.egg-info/top_level.txt
+tests/test_pipeline.py

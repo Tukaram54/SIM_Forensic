@@ -1,0 +1,4 @@
+artifact_type,title,timestamp,source_format,source_path,content,attributes
+sms,Team Meeting,,xml,F:\GitHub\SIM_Forensic\sample_evidence\calendar.xml,Team Meeting,"{""tag"": ""title"", ""text"": ""Team Meeting""}"
+sms,2025-06-15T14:00:00,,xml,F:\GitHub\SIM_Forensic\sample_evidence\calendar.xml,2025-06-15T14:00:00,"{""tag"": ""start"", ""text"": ""2025-06-15T14:00:00""}"
+contact,John Doe,,json,F:\GitHub\SIM_Forensic\sample_evidence\contacts.json,John Doe | +1-555-0123 | john@example.com,"{""email"": ""john@example.com"", ""name"": ""John Doe"", ""phone"": ""+1-555-0123""}"
